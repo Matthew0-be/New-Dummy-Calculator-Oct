@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div id="calculator">
+        <h2>Dummy Calculator</h2>
+        <input autofocus id="num1" type="number" placeholder="First Number" class="input1">
+        <input id="num2" type="number" placeholder="Second Number" class="input2">
+        <button onclick="sum()" class="btn1">+</button>
+        <button onclick="subtract()" class="btn2">-</button>
+        <button onclick="quotient()" class="btn3">/</button>
+        <button onclick="modulus()" class="btn4">%</button>
+        <div id="showAnswer" class="show">Answer will appear here</div>
+    </div>
+
+</body>
+<script>
+    const sum = () => {
+        const answer = Number(num1.value) + Number(num2.value)
+        showAnswer.innerHTML = answer
+    }
+
+    const subtract = () => {
+        const answer = Number(num1.value) - Number(num2.value)
+        showAnswer.innerHTML = answer
+    }
+
+    const quotient = () => {
+        const answer = (Number(num1.value) / Number(num2.value)).toFixed(2)
+        showAnswer.innerHTML = answer
+    }
+
+    const modulus = () => {
+        const answer = Number(num1.value) % Number(num2.value)
+        showAnswer.innerHTML = answer
+    }
+
+
+</script>
+<!-- <script src="script.js"></script> -->
+
+</html>
